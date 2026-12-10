@@ -1,5 +1,7 @@
 # Qwen EPUB Audiobook
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
+
 Подготовка русских EPUB по ролям, локальная озвучка Qwen3-TTS 1.7B на Apple Silicon,
 отдельная аудиокнига M4B и EPUB 3 со встроенным аудио и подсветкой текущего предложения.
 
@@ -368,3 +370,13 @@ QwenTTS — книга и её данные не включены в репоз�
 нормализация громкости, зацикленная музыка 5%, M4B + EPUB.
 Локальный тестовый текст находится в `demo` и не публикуется; для запуска
 из GitHub передайте прежние `manifest.json` и `timeline.json` аргументами.
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
